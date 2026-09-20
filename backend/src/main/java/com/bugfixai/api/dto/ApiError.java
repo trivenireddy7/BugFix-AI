@@ -1,0 +1,1 @@
+package com.bugfixai.api.dto; import java.time.Instant; public record ApiError(Instant timestamp,int status,String error,String message){ public static ApiError of(int s,String e,String m){return new ApiError(Instant.now(),s,e,m);} }

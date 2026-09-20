@@ -1,0 +1,1 @@
+package com.bugfixai.api.repository; import com.bugfixai.api.entity.ErrorAnalysis; import org.springframework.data.jpa.repository.JpaRepository; import java.util.*; public interface ErrorAnalysisRepository extends JpaRepository<ErrorAnalysis,Long>{ List<ErrorAnalysis> findByUserIdOrderByCreatedAtDesc(Long userId); Optional<ErrorAnalysis> findByIdAndUserId(Long id,Long userId); }

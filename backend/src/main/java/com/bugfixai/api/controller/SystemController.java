@@ -1,0 +1,1 @@
+package com.bugfixai.api.controller; import org.springframework.web.bind.annotation.*; import java.util.Map; @RestController public class SystemController{@GetMapping("/api/health") Map<String,String> health(){return Map.of("status","ok");}}

@@ -1,0 +1,1 @@
+package com.bugfixai.api.repository; import com.bugfixai.api.entity.UploadedFile; import org.springframework.data.jpa.repository.JpaRepository; public interface UploadedFileRepository extends JpaRepository<UploadedFile,Long>{}
